@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vione Aglagadan | Personal Page</title>
+  <style>
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      margin: 0;
+      background-color: #f5f7fa;
+      color: #222;
+    }
+
+    header {
+      background-color: #0056b3;
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+      box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+    }
+
+    .header-content {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 25px;
+      flex-wrap: nowrap;
+      flex-direction: row-reverse;
+    }
+
+    .profile-pic {
+      width: 130px;
+      height: 130px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid white;
+      box-shadow: 0 0 10px rgba(255,255,255,0.3);
+    }
+
+    .header-text {
+      text-align: left;
+    }
+
+    .header-text h1 {
+      margin: 0;
+      font-size: 2.3em;
+    }
+
+    .header-text p {
+      margin: 5px 0;
+      font-size: 1.1em;
+    }
+
+    .card {
+      background: white;
+      max-width: 900px;
+      margin: 40px auto;
+      border-radius: 10px;
+      padding: 30px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    }
+
+    .card h2 {
+      color: #0056b3;
+      text-align: center;
+      margin-bottom: 15px;
+    }
+
+    .card p {
+      font-size: 1.1em;
+      line-height: 1.6;
+      text-align: center;
+    }
+
+    .info-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+      margin-top: 20px;
+    }
+
+    .info-box {
+      background-color: #f0f4ff;
+      border-radius: 10px;
+      padding: 15px 25px;
+      text-align: center;
+      min-width: 150px;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+    }
+
+    .info-box strong {
+      color: #0056b3;
+    }
+
+    input, textarea {
+      padding: 10px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-size: 1em;
+      width: 100%;
+      box-sizing: border-box;
+    }
+
+    button {
+      padding: 12px;
+      border: none;
+      border-radius: 8px;
+      background-color: #0056b3;
+      color: white;
+      font-size: 1em;
+      cursor: pointer;
+    }
+
+
+    .movie-clip {
+      display: block;
+      margin: 25px auto;
+      border-radius: 10px;
+      width: 100%;
+      max-width: 450px;
+      height: 150px;
+      object-fit: cover;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    }
+
+    footer {
+      text-align: center;
+      background-color: #0056b3;
+      color: white;
+      padding: 20px;
+      margin-top: 40px;
+      font-size: 0.95em;
+    }
+
+  
+    @media (max-width: 600px) {
+      .header-content {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .header-text {
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  
+  <header>
+    <div class="header-content">
+      <img src="IMG_1586.JPG.JPG.JPG" alt="Vione Aglagadan" class="profile-pic">
+      <div class="header-text">
+        <h1>Vione Aglagadan</h1>
+        <p>BSIT 2nd Year Student</p>
+        <p>Panpacific University</p>
+      </div>
+    </div>
+  </header>
+
+
+  <section class="card">
+    <h2>About Me</h2>
+    <p>Hello! I'm <strong>Vione Aglagadan</strong>, a <strong>19-year-old</strong> student from <strong>Panpacific University</strong>.  
+    I’m currently taking up <strong>BSIT</strong> as a 2nd Year student.  
+    I’m passionate about technology, web design, and building projects that combine creativity with functionality.</p>
+
+    <div class="info-grid">
+      <div class="info-box"><strong>Age:</strong><br>19</div>
+      <div class="info-box"><strong>Course:</strong><br>BSIT</div>
+      <div class="info-box"><strong>Year:</strong><br>2nd Year</div>
+      <div class="info-box"><strong>School:</strong><br>Panpacific University</div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Featured Work</h2>
+
+    <div class="info-grid">
+      <div class="info-box">
+        <strong>E-commerce Platform</strong>
+        <p>A modern, responsive e-commerce solution designed to enhance user experience and optimize conversions. Built for scalability and high performance.</p>
+        <p><em>Tech:</em> React, Node.js, MongoDB, Stripe</p>
+      </div>
+
+      <div class="info-box">
+        <strong>Brand Identity System</strong>
+        <p>Complete visual identity redesign for a tech startup, including logo, guidelines, and digital assets. Creates a consistent and memorable brand presence across all platforms.</p>
+        <p><em>Tools:</em> Illustrator, Photoshop, Figma, After Effects</p>
+      </div>
+
+      <div class="info-box">
+        <strong>Mobile App Design</strong>
+        <p>Intuitive mobile app interface for a fitness tracking application, focusing on accessibility and engaging users through gamification.</p>
+        <p><em>Tools:</em> Figma, Principle, React Native, Lottie</p>
+      </div>
+
+      <div class="info-box">
+        <strong>Dashboard Interface</strong>
+        <p>Clean and functional dashboard for a data analytics platform with complex information architecture and real-time data visualization.</p>
+        <p><em>Tech:</em> Vue.js, D3.js, SCSS, Chart.js</p>
+      </div>
+
+      <div class="info-box">
+        <strong>Marketing Website</strong>
+        <p>Modern marketing website with interactive animations and optimized conversion funnels. Built for high performance and SEO.</p>
+        <p><em>Tech:</em> Next.js, Framer Motion, Tailwind CSS, Vercel</p>
+      </div>
+
+      <div class="info-box">
+        <strong>Creative Portfolio</strong>
+        <p>Artistic portfolio website showcasing immersive galleries, smooth transitions, and creative storytelling for a digital artist.</p>
+        <p><em>Tech:</em> React, Three.js, GSAP, WebGL</p>
+      </div>
+    </div>
+
+    <p style="text-align:center; margin-top:20px;">
+      <strong>Let’s Work Together:</strong> Ready to bring your ideas to life? I’m always excited to take on new challenges and collaborate on innovative projects to create something amazing.
+    </p>
+  </section>
+
+
+  <section class="card">
+    <h2>My Short Movie Clips</h2>
+    <p style="text-align:center;">A creative clip that represents my inspiration and journey in IT.</p>
+
+    <img src="https://i.pinimg.com/originals/b8/15/24/b81524efb1dfb43f2f0eec62e6a91cc0.gif" 
+         alt="Vione Aglagadan Short Clip" 
+         class="movie-clip">
+
+    <img src="https://i.pinimg.com/originals/0f/2d/b4/0f2db49203f971357f7d32a62672c650.gif" 
+         alt="Vione Aglagadan Additional Clip" 
+         class="movie-clip">
+  </section>
+
+  <section class="card">
+    <h2>Contact Information</h2>
+    <p>📞 <strong>09605559344</strong></p>
+    <p>📧 <a href="mailto:vioneaglagadan@gmail.com" style="color:#0056b3; text-decoration:none;">vioneaglagadan@gmail.com</a></p>
+
+
+    <form style="margin-top:20px; display:flex; flex-direction:column; gap:15px;">
+      <input type="email" placeholder="Email" required>
+      <textarea placeholder="Message" rows="5" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    © 2025 Vione Aglagadan | Panpacific University 
+  </footer>
+</body>
+</html>
