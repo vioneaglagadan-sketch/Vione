@@ -8,9 +8,6 @@
 <style>
 body { margin: 0; font-family: Arial; }
 
-/* ============================
-   HORIZONTAL TOP NAVIGATION
-   ============================ */
 .topnav {
   background: #333;
   padding: 10px;
@@ -24,9 +21,6 @@ body { margin: 0; font-family: Arial; }
 }
 .topnav a:hover { background: #575757; }
 
-/* ============================
-   VERTICAL LEFT NAVIGATION
-   ============================ */
 .leftnav {
   position: fixed;
   top: 0;
@@ -45,9 +39,6 @@ body { margin: 0; font-family: Arial; }
 }
 .leftnav a:hover { background: #444; }
 
-/* ============================
-   BURGER NAVIGATION (MOBILE)
-   ============================ */
 .burger {
   display: none;
   font-size: 26px;
@@ -75,9 +66,6 @@ body { margin: 0; font-family: Arial; }
 }
 .sidenav a:hover { background: #575757; }
 
-/* ============================
-   RESPONSIVE
-   ============================ */
 @media (max-width: 750px) {
   .topnav { justify-content: space-between; }
   .burger { display: block; }
@@ -88,7 +76,6 @@ body { margin: 0; font-family: Arial; }
 
 <body>
 
-<!-- HORIZONTAL NAV BAR -->
 <div class="topnav">
   <a href="#">Home</a>
   <a href="#">About</a>
@@ -97,7 +84,6 @@ body { margin: 0; font-family: Arial; }
   <span class="burger" onclick="toggleMenu()">☰</span>
 </div>
 
-<!-- ALWAYS-VISIBLE VERTICAL NAV (LEFT SIDE) -->
 <div class="leftnav">
   <a href="#">Dashboard</a>
   <a href="#">Profile</a>
@@ -105,7 +91,6 @@ body { margin: 0; font-family: Arial; }
   <a href="#">Settings</a>
 </div>
 
-<!-- MOBILE BURGER SLIDE MENU (RIGHT SIDE) -->
 <div id="sidenav" class="sidenav">
   <a href="#" onclick="toggleMenu()">✖ Close</a>
   <a href="#">Home</a>
@@ -123,3 +108,4 @@ function toggleMenu() {
 
 </body>
 </html>
+
