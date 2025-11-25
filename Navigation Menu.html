@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Complete Navigation Demo</title>
+
+<style>
+body { margin: 0; font-family: Arial; }
+
+/* ============================
+   HORIZONTAL TOP NAVIGATION
+   ============================ */
+.topnav {
+  background: #333;
+  padding: 10px;
+  display: flex;
+  gap: 15px;
+}
+.topnav a {
+  color: white;
+  text-decoration: none;
+  padding: 8px 12px;
+}
+.topnav a:hover { background: #575757; }
+
+/* ============================
+   VERTICAL LEFT NAVIGATION
+   ============================ */
+.leftnav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 180px;
+  height: 100vh;
+  background: #222;
+  padding-top: 20px;
+  display: flex;
+  flex-direction: column;
+}
+.leftnav a {
+  color: white;
+  text-decoration: none;
+  padding: 12px;
+}
+.leftnav a:hover { background: #444; }
+
+/* ============================
+   BURGER NAVIGATION (MOBILE)
+   ============================ */
+.burger {
+  display: none;
+  font-size: 26px;
+  cursor: pointer;
+  color: white;
+  margin-left: auto;
+}
+
+.sidenav {
+  width: 200px;
+  background: #333;
+  height: 100vh;
+  position: fixed;
+  top: 0;
+  right: -210px;
+  padding-top: 20px;
+  transition: 0.3s;
+  display: flex;
+  flex-direction: column;
+}
+.sidenav a {
+  color: white;
+  padding: 12px;
+  text-decoration: none;
+}
+.sidenav a:hover { background: #575757; }
+
+/* ============================
+   RESPONSIVE
+   ============================ */
+@media (max-width: 750px) {
+  .topnav { justify-content: space-between; }
+  .burger { display: block; }
+  .leftnav { display: none; }   /* Hide vertical nav on small screens */
+}
+</style>
+</head>
+
+<body>
+
+<!-- HORIZONTAL NAV BAR -->
+<div class="topnav">
+  <a href="#">Home</a>
+  <a href="#">About</a>
+  <a href="#">Services</a>
+  <a href="#">Contact</a>
+  <span class="burger" onclick="toggleMenu()">☰</span>
+</div>
+
+<!-- ALWAYS-VISIBLE VERTICAL NAV (LEFT SIDE) -->
+<div class="leftnav">
+  <a href="#">Dashboard</a>
+  <a href="#">Profile</a>
+  <a href="#">Messages</a>
+  <a href="#">Settings</a>
+</div>
+
+<!-- MOBILE BURGER SLIDE MENU (RIGHT SIDE) -->
+<div id="sidenav" class="sidenav">
+  <a href="#" onclick="toggleMenu()">✖ Close</a>
+  <a href="#">Home</a>
+  <a href="#">About</a>
+  <a href="#">Services</a>
+  <a href="#">Contact</a>
+</div>
+
+<script>
+function toggleMenu() {
+  const menu = document.getElementById("sidenav");
+  menu.style.right = (menu.style.right === "0px") ? "-210px" : "0px";
+}
+</script>
+
+</body>
+</html>
